@@ -1,0 +1,24 @@
+{
+  "name": "@leozhang325/openmotion",
+  "version": "0.0.1",
+  "description": "OpenMotion MCP bridge: connect a self-configured Streamable HTTP MCP endpoint.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18.0",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "openmotion",
+        "apiRange": "^5.0.0",
+        "inject": []
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
